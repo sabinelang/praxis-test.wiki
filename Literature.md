@@ -1,6 +1,4 @@
-Literaturverzeichnis
-
-Themen spezifisch
+**Themen spezifisch**
 Alpers, Svetlana : ‘Ut pictura, ita visio’: Kepler’s Model of the Eye and the Nature of Picturing in the North. In: Svetlana Alpers: The Art of Describing. Dutch Art in the Seventeenth Century. Chicago, University of Chicago Press (1983), S. 26-71. 
 
 Arnheim, Rudolf: Kunst und Sehen. Eine Psychologie des schöpferischen Auges. Berlin, de Gruyter (1978). 
@@ -62,6 +60,7 @@ Manovich, Lev: How to compare one Million images? (2012). > online
 McKevitt, Paul: Integration of Natural Language and Vision Processing. Mehrbändig. Dordrecht u.a., Kluwer Verlag.
 
 McLachland, G.J. und K.E. Basford: Mixture Models: Inference and Applications to Clustering. New York, Marcel Dekker (1988). 
+
 Michels, Karen: Aby Moritz Warburg: Tagebuch der Kulturwissenschaftlichen Bibliothek Warburg. Berlin, Akademie Verlag (2001).
 
 Palmer, Stephen E.: Vision science. Photons to Phenomenology. Cambridge, MIT Press (1999). 
@@ -85,3 +84,39 @@ Svensson, Patrik (Hrsg.): Between Humanities and the Digital. Cambridge, MIT Pre
 Treml, Martin : Warburgs Denkraum. Formen, Motive, Materialien. München u.a., Fink (2014). 
 
 Warnke, Martin et al.: Der Bilderatlas Mnemosyne. Berlin, Akademie Verlag (2000).
+
+**Allgemein**
+
+Ausgaben des International Journal for Digital Art History (Juni 2015, Oktober 2016) > online
+
+Bacher, Johann : Clusteranalyse – Anwendungsorientierte Einführung in Klassifikationsverfahren. München, Oldenburg (2010).
+
+Bock, Hans Hermann: Automatische Klassifikation: Theoretische und praktische Methoden zur Gruppierung und Strukturierung von Daten.Jost Reinecke: Klassifikationsanalyse in Theorie und Praxis. Münster, Waxmann (2008). 
+
+Charu, C. Aggarwal (Hrsg.): Data Clustering. Algorithms and applications.Boca Raton u.a., CRC Press (2014).
+
+Forsyth, David A.: Computer Vision. A Modern Approach. Upper Saddle River, Prentice Hall (2003).
+
+Forsyth, David A. (et al.): Computer Vision. A Modern Approach. Boston, Pearson (2012). 
+
+Gombrich, Ernst: Kunst und Illusion. Zur Psychologie der bildlichen Darstellung. Stuttgart, Belser (1978). 
+
+Gordon, A.D.: Classification. 2nd ed. Boca Raton, Chapman & Hall/CRC (1999). 
+
+Kirk, Andy: Data Visualisation. A Handbook for Data Driven Design. Los Angeles, Sage (2016).
+
+Kohle, Hubertus: Digitale Bildwissenschaft. Glückstadt, Hülsbusch (2013).
+
+Longhi, Roberto: Kurze, aber wahre Geschichte der italienischen Malerei. Köln, DuMont (1996). 
+
+Partsch, Susanna: Einführung in das Studium der Kunstgeschichte. Stuttgart, Reclam (2014).
+
+Petersohn, Helge: Data Mining – Verfahren, Prozesse, Anwendungsarchitektur. München, Oldenbourg Verlag (2005). 
+ 
+Pfisterer, Ulrich: Klassiker der Kunstgeschichte. Von Winckelmann bis Warburg. München, Beck (2007). 
+
+Priese, Lutz: Computer Vision. Einführung in die Verarbeitung und Analyse digitale Bilder. Heidelberg, Berlin, Springer (2015).
+
+Wöllflin, Heinrich: Kunstgeschichtliche Grundbegriffe. München, Bruckmann (2015).
+
+Zhou, Yi-Tong: Artificial Neural Networks for Computer Vision. New York, Berlin u.a., Springer (1992).
